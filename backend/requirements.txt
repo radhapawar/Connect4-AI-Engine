@@ -1,0 +1,6 @@
+anvil-uplink==0.4.2
+tensorflow==2.12.1
+h5py==3.8.0
+numpy
+pandas
+

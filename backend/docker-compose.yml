@@ -1,0 +1,19 @@
+services:
+  anvil-uplink:
+    restart: always
+    container_name: anvil-uplink
+    image: anvil-uplink
+
+    network_mode: host   # ⭐ THIS IS THE KEY FIX ⭐
+
+    volumes:
+      - /home:/c4home
+
+    build:
+      context: .
+      network: host
+
+    environment:
+      - PYTHONUNBUFFERED=1
+      - TF_USE_LEGACY_KERAS=1
+
